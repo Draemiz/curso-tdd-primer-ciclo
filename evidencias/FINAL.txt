@@ -1,0 +1,15 @@
+> curso-tdd@1.0.0 test
+> vitest run test/envio.test.ts --reporter=verbose
+
+
+ RUN  v5.1.2 F:/Documentos/PROGRAMACIÓN Y RESPALDOS/3 SEMESTRE PROGRAMACIÓN/TDD – Desarrollo Guiado por Pruebas/curso tdd
+
+ ✓ test/envio.test.ts > calcularEnvio > debe cobrar $5 para una compra de $20 1ms
+ ✓ test/envio.test.ts > calcularEnvio > debe cobrar $3 para una compra de $70 0ms
+ ✓ test/envio.test.ts > calcularEnvio > debe ofrecer envío gratis para una compra de $150 0ms
+ ✓ test/envio.test.ts > calcularEnvio > debe rechazar compras con valores negativos 1ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed (4)
+   Start at  23:46:58
+   Duration  318ms (transform 47%, import 35%, worker 11%, tests 6%)

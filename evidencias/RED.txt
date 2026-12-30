@@ -1,0 +1,36 @@
+> curso-tdd@1.0.0 test
+> vitest run test/envio.test.ts --reporter=verbose
+
+
+ RUN  v5.1.2 F:/Documentos/PROGRAMACIÓN Y RESPALDOS/3 SEMESTRE PROGRAMACIÓN/TDD – Desarrollo Guiado por Pruebas/curso tdd
+
+ ✓ test/envio.test.ts > calcularEnvio > debe cobrar $5 para una compra de $20 2ms
+ × test/envio.test.ts > calcularEnvio > debe cobrar $3 para una compra de $70 5ms
+   → expected 5 to be 3 // Object.is equality
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/envio.test.ts > calcularEnvio > debe cobrar $3 para una compra de $70
+AssertionError: expected 5 to be 3 // Object.is equality
+
+- Expected
++ Received
+
+- 3
++ 5
+
+ ❯ test/envio.test.ts:10:35
+      8|
+      9|     it("debe cobrar $3 para una compra de $70", () => {
+     10|         expect(calcularEnvio(70)).toBe(3);
+       |                                   ^
+     11|     });
+     12| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 1 passed (2)
+   Start at  23:46:18
+   Duration  318ms (transform 49%, import 30%, tests 10%, worker 10%)
